@@ -1,6 +1,6 @@
 # cat-pol
 
-**Political text classification and analysis powered by LLMs.** A policy-specific wrapper around [cat-stack](https://github.com/chrissoria/cat-stack) with built-in access to 15 political data sources on HuggingFace.
+**Political text classification and analysis powered by LLMs.** A policy-specific wrapper around [cat-stack](https://github.com/chrissoria/cat-stack) with built-in access to 18 political data sources on HuggingFace. Part of the [CatLLM](https://catllm.com) ecosystem.
 
 ## Installation
 

@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "cat-pol"
 dynamic = ["version"]
-description = "Policy document classification powered by LLMs"
+description = "Classify political and policy text with LLMs, with built-in sources such as city ordinances, federal laws, and executive orders"
 readme = "README.md"
 requires-python = ">=3.9"
 license = "GPL-3.0-or-later"
@@ -37,6 +37,7 @@ agent = ["cat-stack[agent]"]
 codex-agent = ["cat-stack[codex-agent]"]
 
 [project.urls]
+Homepage = "https://catllm.com"
 Documentation = "https://github.com/chrissoria/cat-pol#readme"
 Issues = "https://github.com/chrissoria/cat-pol/issues"
 Source = "https://github.com/chrissoria/cat-pol"
