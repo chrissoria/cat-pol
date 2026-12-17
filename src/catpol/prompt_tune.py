@@ -18,7 +18,7 @@ def prompt_tune(
     n: int = None,
     document_context="",
     description="",
-    add_other="prompt",
+    add_other=None,
     **kwargs,
 ):
     """Optimize classification prompts for policy documents using user feedback.
@@ -50,7 +50,8 @@ def prompt_tune(
     description : str
         Additional context about the document or analysis task.
     add_other : str or bool
-        Whether to add an "Other" category. Default "prompt".
+        Whether to add an "Other" category when the list has no catch-all.
+        None (default) uses cat-stack's default. See catstack.prompt_tune().
     **kwargs
         All other arguments passed through to catstack.prompt_tune()
         (api_key, user_model, model_source, models, sample_size,
