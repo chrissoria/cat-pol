@@ -18,7 +18,7 @@ def classify(
     n: int = None,
     document_context="",
     description="",
-    add_other="prompt",
+    add_other=None,
     check_verbosity=True,
     **kwargs,
 ):
@@ -51,7 +51,8 @@ def classify(
     description : str
         Additional context about the document or analysis task.
     add_other : str or bool
-        Whether to add an "Other" category. Default "prompt".
+        Whether to add an "Other" category when the list has no catch-all.
+        None (default) uses cat-stack's default. See catstack.classify().
     check_verbosity : bool
         Whether to check category verbosity. Default True.
     **kwargs
